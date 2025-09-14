@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Animation Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Interactive Animation Showcase</h1>
+        <p>Explore CSS animations and JavaScript interactions</p>
+    </header>
+    
+    <div class="container">
+        <div class="card">
+            <h2>Button Animations</h2>
+            <p>Hover over and click these buttons to see different effects:</p>
+            <div class="btn-container">
+                <button class="btn" id="pulseBtn">Pulse Animation</button>
+                <button class="btn" id="slideBtn">Slide Animation</button>
+                <button class="btn" id="bounceBtn">Bounce Animation</button>
+            </div>
+            <div class="animation-box" id="box1">Box 1</div>
+        </div>
+        
+        <div class="card">
+            <h2>Continuous Animations</h2>
+            <p>These animations run automatically:</p>
+            <div class="animation-box spin" id="box2">Spinning</div>
+            <div class="animation-box pulse" id="box3">Pulsing</div>
+            <button class="btn" id="toggleAnimation">Toggle Animations</button>
+        </div>
+        
+        <div class="card">
+            <h2>Card Flip & Modal</h2>
+            <p>Click the button to see a modal with animation:</p>
+            <button class="btn" id="flipBtn">Flip Animation</button>
+            <button class="btn" id="modalBtn">Open Modal</button>
+            <div class="animation-box" id="box4">Flip Me</div>
+        </div>
+        
+        <div class="card">
+            <h2>Calculator Function</h2>
+            <p>JavaScript functions with parameters and return values:</p>
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="Enter first number" value="5">
+                <input type="number" id="num2" placeholder="Enter second number" value="3">
+            </div>
+            <button class="btn" id="addBtn">Add Numbers</button>
+            <button class="btn" id="multiplyBtn">Multiply Numbers</button>
+            <div class="animation-box" id="resultBox">Result</div>
+        </div>
+    </div>
+    
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Animated Modal</h2>
+            <p>This modal slides in with a smooth animation. You can close it by clicking the button below or the X in the corner.</p>
+            <button class="btn" id="closeModal">Close Modal</button>
+        </div>
+        <div class="close-btn" id="closeModalBtn">X</div>
+    </div>
+    
+    <footer>
+        <p>Created with CSS animations and JavaScript functions</p>
+    </footer>
+
+    
+</body>
+<script src="script.js"></script>
+</html>
